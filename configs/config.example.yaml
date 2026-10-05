@@ -1,0 +1,33 @@
+app:
+  name: AI-Based Intelligent Road & Vehicle Safety Monitoring System
+  version: 0.1.0
+  mock_mode: true
+
+api:
+  host: 127.0.0.1
+  port: 8000
+  cors_origins:
+    - http://localhost:5173
+
+database:
+  url: sqlite:///./road_safety.db
+
+detectors:
+  default_confidence_threshold: 0.5
+  enabled:
+    vehicle: true
+    pothole: true
+    helmet: true
+    seatbelt: true
+  model_paths:
+    vehicle: ""
+    pothole: ""
+    helmet: ""
+    seatbelt: ""
+
+alerts:
+  cooldown_seconds: 60
+
+risk:
+  high_threshold: 70
+  critical_threshold: 85
