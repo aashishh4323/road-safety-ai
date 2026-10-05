@@ -1,21 +1,23 @@
-MIT License
+Copyright (c) 2026 Ashish Kumar . All Rights Reserved.
 
-Copyright (c) 2026 Ashish kumar
+This project, including its source code, documentation, models, datasets, and associated materials, is the exclusive property of the copyright holder.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is granted to view the source code for personal, educational, and evaluation purposes only.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Without prior written permission from the copyright holder, no person or organization may:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Copy or reproduce this project or substantial portions of its source code.
+
+Modify, distribute, publish, or redistribute the project.
+
+Use the project or its source code for commercial purposes.
+
+Use the project as part of another software product or service.
+
+Reuse, train, or deploy the associated AI/ML models for commercial or public purposes.
+
+Claim the project or derivative work as their own.
+
+Any use beyond the permissions explicitly granted above requires prior written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
